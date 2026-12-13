@@ -1,1 +1,165 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover premium fashion, clothing and accessories at affordable prices.">
+    <title>STYLEHUB | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="topbar">Free shipping on orders over ৳3000</div>
+
+    <nav class="navbar">
+        <a href="#" class="logo">STYLE<span>HUB.</span></a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="searchToggle" aria-label="Search">⌕</button>
+            <button id="cartToggle" aria-label="Shopping cart">🛍 <span id="cartCount">0</span></button>
+            <button id="menuToggle" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <div class="search-box" id="searchBox">
+        <input type="search" id="searchInput" placeholder="Search products...">
+    </div>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">NEW COLLECTION 2026</p>
+            <h1>Discover Your<br>Own Style.</h1>
+            <p>Upgrade your wardrobe with modern fashion and timeless designs.</p>
+            <a href="#shop" class="primary-btn">SHOP NOW →</a>
+        </div>
+    </section>
+
+    <section class="categories section" id="categories">
+        <div class="section-heading">
+            <p class="eyebrow">EXPLORE COLLECTIONS</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="category-grid">
+            <button class="category-card" data-category="Men">
+                <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=700" alt="Men fashion">
+                <span>MEN</span>
+            </button>
+
+            <button class="category-card" data-category="Women">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Women fashion">
+                <span>WOMEN</span>
+            </button>
+
+            <button class="category-card" data-category="Accessories">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Accessories">
+                <span>ACCESSORIES</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="shop section" id="shop">
+        <div class="section-heading">
+            <p class="eyebrow">OUR COLLECTION</p>
+            <h2>Trending Products</h2>
+        </div>
+
+        <div class="shop-toolbar">
+            <div class="filters">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Men">Men</button>
+                <button class="filter-btn" data-category="Women">Women</button>
+                <button class="filter-btn" data-category="Accessories">Accessories</button>
+            </div>
+
+            <select id="sortProducts" aria-label="Sort products">
+                <option value="default">Sort By</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo">
+        <div>
+            <p class="eyebrow">LIMITED TIME OFFER</p>
+            <h2>Refresh Your Wardrobe</h2>
+            <p>Find your next favorite look today.</p>
+            <a href="#shop" class="primary-btn">EXPLORE NOW</a>
+        </div>
+    </section>
+
+    <section class="features section" id="about">
+        <div class="feature">
+            <span>🚚</span>
+            <h3>Fast Delivery</h3>
+            <p>Delivery across Bangladesh.</p>
+        </div>
+        <div class="feature">
+            <span>💳</span>
+            <h3>Secure Payment</h3>
+            <p>Convenient payment options.</p>
+        </div>
+        <div class="feature">
+            <span>↩</span>
+            <h3>Easy Returns</h3>
+            <p>Customer-friendly support.</p>
+        </div>
+    </section>
+</main>
+
+<footer id="contact">
+    <div class="footer-content">
+        <div>
+            <a href="#" class="logo">STYLE<span>HUB.</span></a>
+            <p>Your destination for modern fashion.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About Us</a>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>Email: support@example.com</p>
+            <p>Bangladesh</p>
+        </div>
+    </div>
+    <div class="copyright">© 2026 STYLEHUB. All rights reserved.</div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+        <h2>Your Shopping Bag</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-footer">
+        <h3>Total: <span id="cartTotal">৳0</span></h3>
+        <button id="checkoutBtn" class="primary-btn">PROCEED TO CHECKOUT</button>
+        <p class="cart-note">Demo storefront: checkout and payment are not connected yet.</p>
+    </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+  </html>
